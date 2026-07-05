@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/job_scheduler?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC}
+    username: ${DB_USERNAME:job_scheduler}
+    password: ${DB_PASSWORD:job_scheduler}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: false
+  jackson:
+    time-zone: UTC
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:change-me-please}
+    expiration-ms: ${JWT_EXPIRATION_MS:86400000}
+  scheduler:
+    worker-id: ${WORKER_ID:backend-worker}
+  executor:
+    thread-pool-size: ${EXECUTOR_THREAD_POOL_SIZE:4}

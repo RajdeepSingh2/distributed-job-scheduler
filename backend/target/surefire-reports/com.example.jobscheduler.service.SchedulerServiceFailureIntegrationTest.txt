@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: com.example.jobscheduler.service.SchedulerServiceFailureIntegrationTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 3.446 s <<< FAILURE! -- in com.example.jobscheduler.service.SchedulerServiceFailureIntegrationTest
+com.example.jobscheduler.service.SchedulerServiceFailureIntegrationTest.failJobShouldTransitionThroughRetryAndDlqWithoutStayingRunning -- Time elapsed: 0.354 s <<< ERROR!
+java.util.NoSuchElementException: No value present
+	at java.base/java.util.Optional.orElseThrow(Optional.java:377)
+	at com.example.jobscheduler.service.SchedulerServiceFailureIntegrationTest.failJobShouldTransitionThroughRetryAndDlqWithoutStayingRunning(SchedulerServiceFailureIntegrationTest.java:90)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+
